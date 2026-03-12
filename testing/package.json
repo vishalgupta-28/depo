@@ -1,0 +1,10 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@speechmatics/auth": "^0.1.0",
+    "@speechmatics/real-time-client": "^8.2.0"
+  }
+}

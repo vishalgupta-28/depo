@@ -1,0 +1,16 @@
+.env
+node_modules/
+dist/
+logs/
+*.log
+.DS_Store
+.vscode/
+.env.local
+.env.development
+.env.production
+.env.test
+.idea/
+coverage/
+/ai_code
+
+*.md
